@@ -1,12 +1,20 @@
 import { useState } from 'react';
 
-function JobForm() {
+function JobForm({ onAddJob}) {
     const [company, setCompany] = useState("");
     const [title, setTitle] = useState("");
 
     function handleSubmit(e) {
         e.preventDefault();
-        console.log(company, title);
+
+        onAddJob({
+            compay: company,
+            title: title,
+            status: "Applied",
+        });
+
+        setCompany("");
+        setTitle("");
     }
  
 
@@ -23,7 +31,7 @@ function JobForm() {
              value={(e) => setTitle(e.target.value)}
               />
 
-              
+
             <button>Add Job</button>
 
         </form>
