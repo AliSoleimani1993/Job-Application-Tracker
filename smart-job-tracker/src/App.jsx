@@ -1,5 +1,5 @@
 import './styles.css';
-
+import JobForm from './Components/JobForm';
 function App() {
   return (
     <div>

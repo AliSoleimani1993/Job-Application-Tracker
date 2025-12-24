@@ -16,3 +16,19 @@ body {
 h1{
     text-align: center;
 }
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+input {
+    padding: 8px;
+    flex: 1;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
