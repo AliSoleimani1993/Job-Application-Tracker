@@ -54,3 +54,25 @@ button {
     margin-right: 5px;
 }
 
+.job {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    ;
+}
+
+.applied {
+    background: #e3f2fd;;
+}
+
+.interview {
+    background: #fff9c4;;
+}
+
+.offer {
+  background: #c8e6c9;
+}
+
+.rejected {
+  background: #ffcdd2;
+}
