@@ -1,21 +1,17 @@
 import { useState, useEffect } from "react";
 import "./styles.css";
-import JobForm from "./Components/JobForm"
+import JobForm from "./Components/JobForm";
 import JobList from "./Components/JobList";
 
 function App() {
-  const [jobs, setJobs] = useState([]);
-
-  useEffect(() => {
+  const [jobs, setJobs] = useState(() => {
     const savedJobs = localStorage.getItem("jobs");
-    if (savedJobs) {
-      setJobs(JSON.parse(savedJobs));
-    }
-  }, []);
+    return savedJobs ? JSON.parse(savedJobs) : [];
+  });
 
   useEffect(() => {
     localStorage.setItem("jobs", JSON.stringify(jobs));
-  }, [jobs])
+  }, [jobs]);
 
   function addJob(job) {
     setJobs([...jobs, job]);
